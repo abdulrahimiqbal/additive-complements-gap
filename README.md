@@ -1,5 +1,6 @@
 # Spectral Gap and Exact Structural Rigidity for Almost Perfect Additive Complements
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-25-000111.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000111)
 [![Lean Build & Axiom Audit](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/build.yml/badge.svg)](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/build.yml)
 [![Palomar Mechanical Preflight](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/palomar-preflight.yml)
 [![Build Paper PDF](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/paper.yml/badge.svg)](https://github.com/abdulrahimiqbal/additive-complements-gap/actions/workflows/paper.yml)
